@@ -21,6 +21,26 @@ Independent Researcher
 
 **Zenodo DOI:** https://doi.org/10.5281/zenodo.21752892
 
+Academic Citation
+
+Recommended Citation (APA 7th Edition)
+
+Lalgi, D. (2026). Cosmological Bhagwad Gita: When the Gods Become Physics (Version 1.0). Zenodo. https://doi.org/10.5281/zenodo.21752892
+
+DOI: https://doi.org/10.5281/zenodo.21752892
+
+Author: Dineshkumar Lalgi
+
+Affiliation: Kisro Foundation
+
+Publication Year: 2026
+
+Version: 1.0
+## or ##
+How to Cite This Work
+
+Researchers, scholars and readers are encouraged to cite this work using the recommended citation above when referring to or discussing this publication.
+
 ## When the Gods Became Physics
 
 An Epic Science-Fiction Journey Through Vedic Philosophy, Cosmic Physics and Extraterrestrial Civilisations

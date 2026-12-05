@@ -39,6 +39,7 @@ How to Cite This Work
 
 Researchers, scholars and readers are encouraged to cite this work using the recommended citation above when referring to or discussing this publication.
 
+## research publications 
 ## When the Gods Became Physics
 
 An Epic Science-Fiction Journey Through Vedic Philosophy, Cosmic Physics and Extraterrestrial Civilisations

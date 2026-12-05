@@ -1,3 +1,8 @@
+# Read the Book
+
+The complete science-fiction work is available in PDF format.
+
+"Read Cosmological Bhagwad Gita (PDF)" (Cosmological%20Bhagwad%20Gita.pdf)
 
 ---
 

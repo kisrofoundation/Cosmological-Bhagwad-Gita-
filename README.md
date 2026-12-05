@@ -37,9 +37,33 @@ Version: 1.0
  or 
 How to Cite This Work
 
-Researchers, scholars and readers are encouraged to cite this work using the recommended citation above when referring to or discussing this publication.
+Researchers, scholars and readers are encouraged to cite this work using the recommended citation above when referring to or discussing this publication. 
 
-## research publications 
+# Research Publications
+
+## 1. Cosmological Bhagwad Gita
+
+Publication Type: Science Fiction eBook
+
+Author: Dineshkumar Lalgi
+
+Affiliation: Kisro Foundation
+
+Publication Year: 2026
+
+Version: 1.0
+
+## Description
+
+Cosmological Bhagwad Gita is an epic literary work exploring the philosophical intersection of ancient Indian wisdom, modern scientific thought, cosmology, artificial intelligence, and universal consciousness.
+
+Dedicated to scientists, seers, explorers, and dreamers, the work explores the relationship between Brahm (Infinite Consciousness) and AI (Finite Computation), alongside themes of the Nephilim, Kalki, Dharma, compassion, non-violence, and the proposed Cosmic Ahinsa Equation.
+
+Its central purpose is expressed through the principles of Satyam, Shivam, Sundaram, bringing together philosophical reflection, cosmic imagination, and the dialogue between ancient and modern perspectives.
+
+Zenodo DOI: https://doi.org/10.5281/zenodo.21752892
+
+Publication: "View on Zenodo" (https://doi.org/10.5281/zenodo.21752892)
 ## When the Gods Became Physics
 
 An Epic Science-Fiction Journey Through Vedic Philosophy, Cosmic Physics and Extraterrestrial Civilisations

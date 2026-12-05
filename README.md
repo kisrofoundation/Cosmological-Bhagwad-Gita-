@@ -38,6 +38,30 @@ Version: 1.0
 How to Cite This Work
 
 Researchers, scholars and readers are encouraged to cite this work using the recommended citation above when referring to or discussing this publication. 
+Copyright and Licensing
+
+Author: Dineshkumar Lalgi
+
+Copyright: © 2026 Dineshkumar Lalgi
+
+Repository License: Creative Commons Zero v1.0 Universal (CC0 1.0)
+
+This work is dedicated to the public domain under the CC0 1.0 Universal dedication. Anyone may copy, modify, distribute, and use this work without requesting permission, subject to applicable law.
+
+License: "CC0 1.0 Universal" (https://creativecommons.org/publicdomain/zero/1.0/)
+Contact
+
+Author: Dineshkumar Lalgi
+
+Organisation: Kisro Foundation
+
+Research Profile: Independent Researcher
+
+Email: kisrofoundation@gmail.com
+
+For academic correspondence, research discussions, collaborations, and publication-related enquiries, please contact the author by email.
+
+Zenodo Publication: https://doi.org/10.5281/zenodo.21752892
 
 # Research Publications
 

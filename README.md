@@ -38,7 +38,8 @@ Version: 1.0
 How to Cite This Work
 
 Researchers, scholars and readers are encouraged to cite this work using the recommended citation above when referring to or discussing this publication. 
-Copyright and Licensing
+
+## Copyright and Licensing
 
 Author: Dineshkumar Lalgi
 
@@ -48,7 +49,7 @@ Repository License: Creative Commons Zero v1.0 Universal (CC0 1.0)
 
 This work is dedicated to the public domain under the CC0 1.0 Universal dedication. Anyone may copy, modify, distribute, and use this work without requesting permission, subject to applicable law.
 
-License: "CC0 1.0 Universal" (https://creativecommons.org/publicdomain/zero/1.0/)
+## License: "CC0 1.0 Universal" (https://creativecommons.org/publicdomain/zero/1.0/)
 Contact
 
 Author: Dineshkumar Lalgi

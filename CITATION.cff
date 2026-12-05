@@ -1,24 +1,29 @@
 cff-version: 1.2.0
 message: "If you use this creative work, please cite it as follows."
 type: book
-title: "Cosmological Bhagwad Gita – When the Gods Became Physics"
+title: "Cosmological Bhagwad Gita - When the Gods Became Physics"
+
 authors:
 
 - family-names: "Lalgi"
   given-names: "Dineshkumar"
   affiliation: "Kisro Foundation"
-  abstract: >-
-  A science-fiction work inspired by the Bhagavad Gita,
-  the Rigveda, cosmology, modern physics, artificial
-  intelligence, and hypothetical extraterrestrial civilisations.
-  The work combines philosophical inspiration with
-  imaginative cosmic storytelling.
-  keywords:
-- Science Fiction
-- Cosmology
-- Bhagavad Gita
-- Rigveda
-- Extraterrestrial Civilisations
-- Quantum Mechanics
-- Artificial Intelligence
-  url: "https://github.com/kisrofoundation/Cosmological-Bhagwad-Gita-"
+
+abstract: >-
+A science-fiction work inspired by the Bhagavad Gita,
+the Rigveda, cosmology, modern physics, artificial
+intelligence, and hypothetical extraterrestrial civilisations.
+The work combines philosophical inspiration with
+imaginative cosmic storytelling.
+
+keywords:
+
+- "Science Fiction"
+- "Cosmology"
+- "Bhagavad Gita"
+- "Rigveda"
+- "Extraterrestrial Civilisations"
+- "Quantum Mechanics"
+- "Artificial Intelligence"
+
+url: "https://github.com/kisrofoundation/Cosmological-Bhagwad-Gita-"

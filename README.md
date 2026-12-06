@@ -213,7 +213,7 @@ Research and Creative Interests: Astronomy, astrophysics, cosmology, science fic
 
 The complete science-fiction work is available in PDF format.
 
-"Read Cosmological Bhagwad Gita – PDF" (Cosmological%20Bhagwad%20Gita%20.pdf)
+"Read Cosmological Bhagwad Gita – PDF" (https://github.com/kisrofoundation/Cosmological-Bhagwad-Gita-/blob/2627b0290e6e538e680f5731de1092d55b9de83c/Cosmological%20Bhagwad%20Gita%20.pdf)
 
 ## 12. Scientific and Creative Disclaimer
 
